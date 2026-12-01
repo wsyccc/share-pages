@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; form-action 'none'; base-uri 'none'">
+<title>生成口令页面</title>
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="packager.js" defer></script>
+</head>
+<body>
+<main class="shell">
+  <header>
+    <h1>生成口令页面</h1>
+    <p>选择一份独立 HTML。浏览器会在本机加密文件，并下载一份可发布的 HTML。</p>
+  </header>
+  <form id="pack" class="panel">
+    <div class="field">
+      <label for="source">HTML 文件</label>
+      <input id="source" type="file" accept=".html,.htm,text/html" required>
+    </div>
+    <div class="field">
+      <label for="passphrase">口令</label>
+      <input id="passphrase" type="password" autocomplete="new-password" minlength="12" required aria-describedby="passphrase-help">
+      <div class="actions">
+        <button id="generate" class="secondary" type="button">生成随机口令</button>
+        <label class="show"><input id="show" type="checkbox"> 显示口令</label>
+      </div>
+      <p id="passphrase-help">推荐生成随机口令。请先保存口令，分享时和网页链接分开发送。</p>
+    </div>
+    <button id="download" class="button">加密并下载</button>
+    <p id="status" role="status"></p>
+  </form>
+</main>
+</body>
+</html>

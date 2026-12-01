@@ -17,3 +17,11 @@ p { margin: .65rem 0 1rem; color: #445b52; }
 .button:disabled { opacity: .63; cursor: wait; }
 a { color: #215b4e; text-underline-offset: .2em; }
 :focus-visible { outline: 3px solid #9e6725; outline-offset: 3px; }
+.field { display: grid; gap: .45rem; margin-bottom: 1.15rem; }
+.field > label { font-weight: 650; }
+.field input[type="password"], .field input[type="text"], .field input[type="file"] { width: 100%; min-width: 0; padding: .55rem .68rem; border: 1px solid #b8cbbd; border-radius: .55rem; font: inherit; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem 1rem; }
+.secondary { padding: .35rem .65rem; color: #215b4e; background: #edf4eb; border: 1px solid #c9dbcd; border-radius: .48rem; font: inherit; cursor: pointer; }
+.show { font-size: .88rem; }
+.field p, #status { margin: .2rem 0 0; font-size: .9rem; }
+#status:not(:empty) { margin-top: .75rem; }
